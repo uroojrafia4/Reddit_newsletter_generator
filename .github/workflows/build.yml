@@ -37,13 +37,13 @@ jobs:
 
     - name: Build executable with hidden imports
       run: |
-        pyinstaller --onefile --windowed ^
-          --name "Reddit Newsletter Generator" ^
-          --hidden-import=praw ^
-          --hidden-import=prawcore ^
-          --hidden-import=requests ^
-          --hidden-import=urllib3 ^
-          --collect-all praw ^
+        pyinstaller --onefile --windowed `
+          --name "Reddit Newsletter Generator" `
+          --hidden-import=praw `
+          --hidden-import=prawcore `
+          --hidden-import=requests `
+          --hidden-import=urllib3 `
+          --collect-all praw `
           newsletter_generator.py
 
     - name: Verify exe was created
